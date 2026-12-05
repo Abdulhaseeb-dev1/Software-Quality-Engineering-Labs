@@ -1,0 +1,6 @@
+﻿Email: invalid@email -> Validation: Please match the requested format.
+Email: wrong@ -> Validation: Please match the requested format.
+Email: @notdomain.com -> Validation: Please match the requested format.
+Email: user123@.com -> Validation: Please match the requested format.
+Valid-format email entered: Abdul.Haseeb@example.com
+Validation after valid email: ''

@@ -1,0 +1,5 @@
+﻿Saved screenshot for https://www.wikipedia.org -> task01_wikipedia.png
+Base64 characters: 170824
+PNG bytes: 128118
+Saved screenshot for https://example.com -> task01_example.png
+Saved screenshot for https://the-internet.herokuapp.com -> task01_the_internet.png

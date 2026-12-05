@@ -1,0 +1,5 @@
+﻿First Name: Abdul 
+Last Name: Haseeb
+Email: Abdul.Haseeb@example.com
+Gender (Male) selected: True
+Mobile Number: 0300123456

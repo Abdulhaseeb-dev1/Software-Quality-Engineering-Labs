@@ -1,0 +1,8 @@
+﻿After clicking Male:
+  Male selected: True
+  Female selected: False
+  Other selected: False
+After clicking Female:
+  Male selected: False
+  Female selected: True
+  Other selected: False

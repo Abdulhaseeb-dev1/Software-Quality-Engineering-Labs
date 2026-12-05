@@ -1,0 +1,2 @@
+﻿Button text (enableAfter): Will enable 5 seconds
+Button text (visibleAfter): Visible After 5 Seconds

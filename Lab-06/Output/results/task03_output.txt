@@ -1,0 +1,15 @@
+﻿.Failure screenshot saved -> task03_failure_test_wikipedia_wrong_title_fails_20261205_210311.png
+F
+======================================================================
+FAIL: test_wikipedia_wrong_title_fails (__main__.ScreenshotTest.test_wikipedia_wrong_title_fails)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "d:\SQA github assignment\Lab-06\Tasks\Task-03\task03_failure_screenshot.py", line 39, in test_wikipedia_wrong_title_fails
+    assert "Not Wikipedia" in self.driver.title
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+----------------------------------------------------------------------
+Ran 2 tests in 17.363s
+
+FAILED (failures=1)

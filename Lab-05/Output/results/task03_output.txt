@@ -1,0 +1,6 @@
+﻿Implicit Wait found 'Visible After 5 Seconds' in 5.01s
+Explicit Wait found clickable 'Visible After 5 Seconds' in 5.39s
+
+Comparison Summary:
+  Implicit Wait time: 5.01s (only checks DOM presence)
+  Explicit Wait time: 5.39s (waits for exact condition like clickability)

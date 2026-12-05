@@ -1,0 +1,3 @@
+﻿Selected by visible text: Green
+Selected by index (3): Yellow
+Selected by value ('5'): Black
