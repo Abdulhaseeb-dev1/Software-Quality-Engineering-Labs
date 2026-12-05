@@ -1,16 +1,14 @@
 Software Quality Engineering
 
+
 Course Information
-
 Course Name: Software Quality Engineering
-
 Student Name: Abdul Haseeb
-
 Registration Number: CSC-23F-154
-
 Semester and Section: CS7B
-
 Lab Instructor: Sir Hassan Raza
+
+
 
 Repository Description
 
@@ -20,18 +18,14 @@ Throughout these labs, I have worked on understanding software quality engineeri
 
 This repository also demonstrates my practical learning progress and provides an organized record of my work throughout the course.
 
+
+
 List of Completed Labs
 
 Lab 01
-
 Lab 02
-
 Lab 03
-
 Lab 04
-
 Lab 05
-
 Lab 06
-
 Lab 07
